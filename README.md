@@ -407,11 +407,12 @@ Les modificateurs sont configurés avec des déclenchements croisés pour évite
 
 ## Combinaisons
 
-Les quatre combinaisons utilisent un délai de 50 ms :
+Les combinaisons utilisent un délai de 50 ms :
 
 | Touches | Action |
 |---|---|
 | Positions 1–4 | Active/désactive `NUMPAD` |
+| Positions 1, 13 et 25 | Active/désactive `GAME` |
 | Positions 7–10 | Active/désactive `FCTN` |
 | Positions 25–28 | Passe en `FR_CA` |
 | Positions 31–34 | Passe en `BEPO` |
